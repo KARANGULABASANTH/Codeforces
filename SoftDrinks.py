@@ -1,0 +1,13 @@
+# li=list(map(int,input().split()))
+# n=li[0]
+# k=li[1]
+# l=li[2]
+# c=li[3]
+# d=li[4]
+# p=li[5]
+# nl=li[6]
+# np=li[7]
+# drinks=(k*l)//nl
+# salt=p//np 
+# lime=c*d
+# print(min(drinks,salt,lime)//3)
